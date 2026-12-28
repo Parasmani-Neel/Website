@@ -30,6 +30,21 @@ public class ResultHighlightViewModel
     public string Initials { get; set; } = "";
 }
 
+public class WeeklyTopperViewModel
+{
+    public int Rank { get; set; }
+    public string Name { get; set; } = "";
+    public string Marks { get; set; } = "";
+}
+
+public class WeeklyResultGroupViewModel
+{
+    public string ClassLabel { get; set; } = "";
+    public string Subject { get; set; } = "";
+    public string TotalMarks { get; set; } = "";
+    public List<WeeklyTopperViewModel> Toppers { get; set; } = new();
+}
+
 public class StatViewModel
 {
     public string Value { get; set; } = "";

@@ -23,7 +23,7 @@
             @foreach (var course in Model)
             {
                 <div class="col-md-6 col-lg-4">
-                    <div class="course-card">
+                    <div class="course-card @(course.Subjects.Contains("Chemistry") ? "chem-bio-3d" : "")">
                         <div class="course-icon">
                             @if (course.Icon == "svg-flask")
                             {

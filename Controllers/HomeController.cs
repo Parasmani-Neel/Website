@@ -86,6 +86,31 @@ public class HomeController : Controller
         new ResultHighlightViewModel { Name = "Jinay", Achievement = "Class 9 CBSE Maths", Year = "", Percentage = "79/80" },
     };
 
+    // Latest weekly test toppers (update this list every week).
+    public static readonly List<WeeklyResultGroupViewModel> WeeklyResults = new()
+    {
+        new WeeklyResultGroupViewModel
+        {
+            ClassLabel = "Std 12 (EM)", Subject = "Chemistry", TotalMarks = "70",
+            Toppers = new()
+            {
+                new WeeklyTopperViewModel { Rank = 1, Name = "Parv", Marks = "43" },
+                new WeeklyTopperViewModel { Rank = 2, Name = "Tanmay", Marks = "36.5" },
+                new WeeklyTopperViewModel { Rank = 3, Name = "Jiya", Marks = "32" },
+            }
+        },
+        new WeeklyResultGroupViewModel
+        {
+            ClassLabel = "Std 11 (EM)", Subject = "Chemistry", TotalMarks = "20",
+            Toppers = new()
+            {
+                new WeeklyTopperViewModel { Rank = 1, Name = "Jinay", Marks = "19.5" },
+                new WeeklyTopperViewModel { Rank = 2, Name = "Fuzail", Marks = "18.5" },
+                new WeeklyTopperViewModel { Rank = 3, Name = "Yog", Marks = "17.5" },
+            }
+        },
+    };
+
     public static readonly List<StatViewModel> Stats = new()
     {
         new StatViewModel { Value = "5000+", Label = "Students Mentored", Icon = "bi-people-fill" },

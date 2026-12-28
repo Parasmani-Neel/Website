@@ -512,3 +512,56 @@ a { text-decoration: none; }
 .result-card-compact{padding:1rem .7rem;border-left:none;border-top:4px solid var(--gold)}
 .result-card-compact h6{font-size:.95rem}
 .nav-link-results{background:linear-gradient(135deg,var(--gold),var(--gold-light));color:var(--navy-dark)!important;font-weight:800;border-radius:999px;padding:.35rem .9rem!important;margin:0 .25rem}
+
+/* ===== Chemistry & Biology light 3D ===== */
+.subject-3d-row{perspective:900px}
+.subject-3d{position:relative;overflow:hidden;transform-style:preserve-3d;transition:transform .35s ease,box-shadow .35s ease}
+.subject-3d h5{font-size:1rem}
+.subject-3d-icon{display:inline-flex;align-items:center;justify-content:center;width:46px;height:46px;margin-bottom:.45rem;border-radius:50%;font-size:1.45rem;color:var(--gold-light);background:rgba(255,255,255,.12);box-shadow:inset 0 2px 6px rgba(255,255,255,.35),0 10px 20px rgba(0,0,0,.3);transform:translateZ(34px)}
+.subject-3d-icon svg{width:1.45rem;height:1.45rem}
+.chem-3d{background:linear-gradient(150deg,rgba(26,138,114,.45),rgba(11,37,69,.35));border:1px solid rgba(94,234,212,.45)}
+.bio-3d{background:linear-gradient(150deg,rgba(74,222,128,.38),rgba(11,37,69,.35));border:1px solid rgba(134,239,172,.45)}
+.bio-3d .subject-3d-icon{color:#bbf7d0}
+.spin-y{animation:spinY 6s ease-in-out infinite;transform-style:preserve-3d}
+@keyframes spinY{0%,100%{transform:translateZ(34px) rotateY(0deg)}50%{transform:translateZ(34px) rotateY(180deg)}}
+@media(hover:hover){
+  .chem-3d:hover{transform:rotateY(-10deg) rotateX(6deg) translateY(-6px);box-shadow:0 24px 44px rgba(0,0,0,.4)}
+  .bio-3d:hover{transform:rotateY(10deg) rotateX(6deg) translateY(-6px);box-shadow:0 24px 44px rgba(0,0,0,.4)}
+}
+.chem-bio-3d{position:relative;overflow:hidden;border-top:4px solid var(--teal)}
+.chem-bio-3d::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 30%,rgba(244,201,93,.22) 48%,transparent 62%);transform:translateX(-120%);transition:transform .7s ease;pointer-events:none}
+.chem-bio-3d .course-icon{animation:spinY 7s ease-in-out infinite;transform-style:preserve-3d}
+@media(hover:hover){
+  .chem-bio-3d:hover{transform:translateY(-10px) rotateX(5deg) rotateY(-6deg);box-shadow:0 30px 54px rgba(11,37,69,.22)}
+  .chem-bio-3d:hover::after{transform:translateX(120%)}
+}
+.chem-3d-card,.bio-3d-card{transform-style:preserve-3d;transition:transform .35s ease,box-shadow .35s ease}
+.chem-3d-card{border-top:4px solid var(--teal)}
+.bio-3d-card{border-top:4px solid #4ade80}
+.chem-3d-card .faculty-avatar,.bio-3d-card .faculty-avatar{animation:spinY 8s ease-in-out infinite;transform-style:preserve-3d}
+@media(hover:hover){
+  .chem-3d-card:hover{transform:translateY(-8px) rotateY(-7deg) rotateX(4deg);box-shadow:0 28px 50px rgba(26,138,114,.28)}
+  .bio-3d-card:hover{transform:translateY(-8px) rotateY(7deg) rotateX(4deg);box-shadow:0 28px 50px rgba(74,222,128,.3)}
+}
+@media(max-width:575.98px){.subject-3d{padding:.8rem .35rem}.subject-3d h5{font-size:.82rem}.subject-3d-icon{width:38px;height:38px;font-size:1.15rem}}
+@media(prefers-reduced-motion:reduce){.spin-y,.chem-bio-3d .course-icon,.chem-3d-card .faculty-avatar,.bio-3d-card .faculty-avatar{animation:none}}
+
+/* ===== Weekly result toppers ===== */
+.weekly-toppers-section{background:linear-gradient(180deg,#fff,#eef6f3)}
+.weekly-topper-card{height:100%;background:#fff;border-radius:20px;padding:1.8rem;border:1px solid #e3eee9;border-top:5px solid var(--teal);box-shadow:0 16px 36px rgba(11,37,69,.1);transform-style:preserve-3d;transition:transform .3s ease,box-shadow .3s ease}
+@media(hover:hover){.weekly-topper-card:hover{transform:translateY(-7px) rotateX(3deg) rotateY(-3deg);box-shadow:0 26px 48px rgba(11,37,69,.18)}}
+.weekly-topper-head{display:flex;align-items:center;gap:1rem;margin-bottom:1.2rem;color:var(--navy)}
+.weekly-topper-head p{color:var(--text-muted);font-weight:600}
+.weekly-topper-icon{display:inline-flex;align-items:center;justify-content:center;width:52px;height:52px;flex:0 0 52px;border-radius:14px;font-size:1.6rem;color:var(--gold-light);background:linear-gradient(135deg,var(--navy),#17457b);box-shadow:0 12px 24px rgba(11,37,69,.28);animation:spinY 7s ease-in-out infinite}
+.weekly-topper-icon svg{width:1.6rem;height:1.6rem}
+.weekly-topper-list{list-style:none;margin:0;padding:0}
+.weekly-topper-row{display:flex;align-items:center;gap:.9rem;padding:.8rem .9rem;border-radius:14px;margin-bottom:.6rem;background:var(--light-bg)}
+.weekly-topper-row.rank-1{background:linear-gradient(120deg,#fff3cf,#ffe9a8);border:1px solid var(--gold)}
+.weekly-rank{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;flex:0 0 34px;border-radius:50%;font-family:var(--font-heading);font-weight:800;color:#fff;background:var(--navy)}
+.rank-1 .weekly-rank{background:linear-gradient(135deg,var(--gold),var(--gold-light));color:var(--navy-dark)}
+.rank-2 .weekly-rank{background:#8fa3b8}
+.rank-3 .weekly-rank{background:#c07a3a}
+.weekly-name{font-family:var(--font-heading);font-weight:700;color:var(--navy);flex:1;min-width:0}
+.weekly-marks{font-family:var(--font-heading);font-weight:800;font-size:1.25rem;color:var(--teal)}
+.weekly-total{font-size:.85rem;color:var(--text-muted);font-weight:600}
+@media(prefers-reduced-motion:reduce){.weekly-topper-icon{animation:none}}

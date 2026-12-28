@@ -22,7 +22,7 @@
             @foreach (var f in Model)
             {
                 <div class="col-sm-8 col-lg-4">
-                    <div class="faculty-card">
+                    <div class="faculty-card @(f.Subject.Contains("Chemistry") ? "chem-3d-card" : f.Subject.Contains("Biology") ? "bio-3d-card" : "")">
                         <div class="faculty-avatar">@f.Initials</div>
                         <h6 class="mb-1">@f.Name</h6>
                         <p class="small mb-1 fw-semibold" style="color:var(--teal);">@f.Subject</p>

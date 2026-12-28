@@ -47,9 +47,10 @@
                     <div class="hero-float-chip chip-a"><i class="bi bi-mortarboard-fill"></i> JEE / NEET / GUJCET</div>
                     <div class="hero-float-chip chip-b"><i class="bi bi-trophy-fill"></i> 100/100 Toppers</div>
                     <div class="hero-float-chip chip-c"><i class="bi bi-people-fill"></i> Small Batches</div>
-                    <div class="row g-3 mt-2">
-                        <div class="col-6"><div class="subject-chip tilt text-center"><h5 class="text-white mb-1">Chemistry &amp; Biology</h5><p class="small text-secondary-light mb-0">Std 11 &amp; 12</p></div></div>
-                        <div class="col-6"><div class="subject-chip tilt text-center"><h5 class="text-white mb-1">Maths &amp; Science</h5><p class="small text-secondary-light mb-0">Std 8, 9 &amp; 10</p></div></div>
+                    <div class="row g-3 mt-2 subject-3d-row">
+                        <div class="col-4"><div class="subject-chip subject-3d chem-3d tilt text-center"><span class="subject-3d-icon spin-y"><partial name="_FlaskIcon" /></span><h5 class="text-white mb-1">Chemistry</h5><p class="small text-secondary-light mb-0">Std 11 &amp; 12</p></div></div>
+                        <div class="col-4"><div class="subject-chip subject-3d bio-3d tilt text-center"><span class="subject-3d-icon spin-y"><i class="bi bi-flower2"></i></span><h5 class="text-white mb-1">Biology</h5><p class="small text-secondary-light mb-0">Std 11 &amp; 12</p></div></div>
+                        <div class="col-4"><div class="subject-chip subject-3d tilt text-center"><span class="subject-3d-icon"><i class="bi bi-calculator"></i></span><h5 class="text-white mb-1">Maths &amp; Science</h5><p class="small text-secondary-light mb-0">Std 8, 9 &amp; 10</p></div></div>
                     </div>
                 </div>
             </div>
@@ -117,6 +118,8 @@
     </div>
 </section>
 
+<partial name="_WeeklyToppers" />
+
 <section class="stat-strip py-5">
     <div class="container">
         <div class="row text-center g-4">
@@ -159,7 +162,7 @@
             @foreach (var course in HomeController.CourseList.Take(6))
             {
                 <div class="col-md-6 col-lg-4">
-                    <div class="course-card">
+                    <div class="course-card @(course.Subjects.Contains("Chemistry") ? "chem-bio-3d" : "")">
                         <div class="course-icon">
                             @if (course.Icon == "svg-flask")
                             {
@@ -247,7 +250,7 @@
             @foreach (var f in HomeController.FacultyList)
             {
                 <div class="col-sm-8 col-lg-4">
-                    <div class="faculty-card">
+                    <div class="faculty-card @(f.Subject.Contains("Chemistry") ? "chem-3d-card" : f.Subject.Contains("Biology") ? "bio-3d-card" : "")">
                         <div class="faculty-avatar">@f.Initials</div>
                         <h6 class="mb-1">@f.Name</h6>
                         <p class="small mb-1 fw-semibold" style="color:var(--teal);">@f.Subject</p>

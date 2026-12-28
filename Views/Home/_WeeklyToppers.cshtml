@@ -1,0 +1,36 @@
+@using Parasmani.Controllers
+<section class="section weekly-toppers-section" id="weekly-toppers">
+    <div class="container">
+        <div class="text-center mx-auto mb-4" style="max-width:680px;">
+            <span class="eyebrow"><i class="bi bi-calendar-week me-1"></i> Weekly Results</span>
+            <h2 class="section-title mt-2">Weekly Result Toppers</h2>
+            <p class="section-lead mx-auto">Top scorers from our latest weekly tests — regular testing, real progress.</p>
+        </div>
+        <div class="row g-4 justify-content-center">
+            @foreach (var group in HomeController.WeeklyResults)
+            {
+                <div class="col-md-6 col-lg-5">
+                    <div class="weekly-topper-card">
+                        <div class="weekly-topper-head">
+                            <span class="weekly-topper-icon"><partial name="_FlaskIcon" /></span>
+                            <div>
+                                <h4 class="mb-0">@group.ClassLabel — @group.Subject</h4>
+                                <p class="mb-0 small">Weekly Test &middot; Total Marks: @group.TotalMarks</p>
+                            </div>
+                        </div>
+                        <ol class="weekly-topper-list">
+                            @foreach (var t in group.Toppers)
+                            {
+                                <li class="weekly-topper-row rank-@t.Rank">
+                                    <span class="weekly-rank">@t.Rank</span>
+                                    <span class="weekly-name">@t.Name</span>
+                                    <span class="weekly-marks">@t.Marks<span class="weekly-total"> / @group.TotalMarks</span></span>
+                                </li>
+                            }
+                        </ol>
+                    </div>
+                </div>
+            }
+        </div>
+    </div>
+</section>
