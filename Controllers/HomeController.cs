@@ -75,9 +75,9 @@ public class HomeController : Controller
     // Real achievers taken from the result posters in the gallery below.
     public static readonly List<ResultHighlightViewModel> ResultList = new()
     {
-        new ResultHighlightViewModel { Name = "Bindi Shah", Achievement = "Std 10 Science", Year = "2024", Percentage = "100/100" },
-        new ResultHighlightViewModel { Name = "Shah Punya", Achievement = "Std 10 Maths", Year = "2025", Percentage = "100/100" },
         new ResultHighlightViewModel { Name = "Samvid Shah", Achievement = "Std 10 Science", Year = "2026", Percentage = "100/100" },
+        new ResultHighlightViewModel { Name = "Shah Punya", Achievement = "Std 10 Maths", Year = "2025", Percentage = "100/100" },
+        new ResultHighlightViewModel { Name = "Bindi Shah", Achievement = "Std 10 Science", Year = "2024", Percentage = "100/100" },
         new ResultHighlightViewModel { Name = "Monal Shah", Achievement = "Chemistry", Year = "", Percentage = "100/100" },
         new ResultHighlightViewModel { Name = "Nishra Shah", Achievement = "Student of the Year - Science", Year = "", Percentage = "98/100" },
         new ResultHighlightViewModel { Name = "Yashvi Shah", Achievement = "Student of the Year - Science 99, Std Maths 95", Year = "", Percentage = "" },
@@ -122,14 +122,20 @@ public class HomeController : Controller
 
     public static readonly List<GalleryPhotoViewModel> GalleryPhotos = new()
     {
-        new GalleryPhotoViewModel { ImagePath = "~/images/gallery/student-of-the-year.jpg", Title = "Student of the Year", Caption = "GSEB Class 10 topper - Science 98, S.Maths 98", AltText = "Parasmani GSEB Class 10 student of the year poster, Science 98 and S.Maths 98" },
-        new GalleryPhotoViewModel { ImagePath = "~/images/gallery/science-topper-bindi-shah.jpg", Title = "Science Topper", Caption = "Bindi Shah - 100/100 in Std 10 Science", AltText = "Bindi Shah Std 10 Science 100 out of 100 result poster" },
+        new GalleryPhotoViewModel { ImagePath = "~/images/gallery/neel-sir-digital-board-teaching.jpg", Title = "Teaching on the Digital Board", Caption = "Dr. Neel Sir explaining trigonometry on the digital board", AltText = "Dr. Neel Sir explaining trigonometry formulae on the digital board" },
+        new GalleryPhotoViewModel { ImagePath = "~/images/gallery/neel-sir-whiteboard-explaining.jpg", Title = "Smart Board Geometry", Caption = "Geometry explained on the smart board", AltText = "Teacher explaining geometry triangles on the smart board" },
+        new GalleryPhotoViewModel { ImagePath = "~/images/gallery/neel-sir-teaching-equation.jpg", Title = "Smart Board Teaching", Caption = "Solving equations on the smart board", AltText = "Dr. Neel Sir solving a quadratic equation on the smart board" },
+        new GalleryPhotoViewModel { ImagePath = "~/images/gallery/neel-sir-explaining-to-class.jpg", Title = "Explaining in Class", Caption = "Dr. Neel Sir explaining to students in class", AltText = "Dr. Neel Sir explaining a concept to students seated in the classroom" },
+        new GalleryPhotoViewModel { ImagePath = "~/images/gallery/teacher-students-whiteboard.jpg", Title = "With Our Students", Caption = "Dr. Neel Sir with students in the classroom", AltText = "Dr. Neel Sir with Parasmani students in front of the classroom whiteboard" },
+        new GalleryPhotoViewModel { ImagePath = "~/images/gallery/neel-sir-students-whiteboard.jpg", Title = "Personal Attention", Caption = "Personal attention from Dr. Neel Sir", AltText = "Dr. Neel Sir with students in front of the whiteboard" },
+        new GalleryPhotoViewModel { ImagePath = "~/images/gallery/science-100-samvid-shah.jpg", Title = "100/100 in Science", Caption = "Samvid Shah - 100/100 in Std 10 Science", AltText = "Samvid Shah Student of the Year Science 100 out of 100" },
         new GalleryPhotoViewModel { ImagePath = "~/images/gallery/maths-topper-shah-punya.jpg", Title = "Maths Topper", Caption = "Shah Punya - 100/100 in Std 10 Maths", AltText = "Shah Punya Std 10 Maths 100 out of 100 result poster" },
+        new GalleryPhotoViewModel { ImagePath = "~/images/gallery/science-topper-bindi-shah.jpg", Title = "Science Topper", Caption = "Bindi Shah - 100/100 in Std 10 Science", AltText = "Bindi Shah Std 10 Science 100 out of 100 result poster" },
+        new GalleryPhotoViewModel { ImagePath = "~/images/gallery/student-of-the-year.jpg", Title = "Student of the Year", Caption = "GSEB Class 10 topper - Science 98, S.Maths 98", AltText = "Parasmani GSEB Class 10 student of the year poster, Science 98 and S.Maths 98" },
         new GalleryPhotoViewModel { ImagePath = "~/images/gallery/student-of-the-year-yashvi.jpg", Title = "Student of the Year", Caption = "Yashvi Shah - Science 99, Std Maths 95", AltText = "Yashvi Shah student of the year poster" },
         new GalleryPhotoViewModel { ImagePath = "~/images/gallery/board-science-results-2024-25.jpg", Title = "Board Results 2024-25", Caption = "Std 10 Science results 2024-25", AltText = "Parasmani Std 10 Science board results 2024-25 list" },
         new GalleryPhotoViewModel { ImagePath = "~/images/gallery/chemistry-topper-grade11.jpg", Title = "Chemistry Achiever", Caption = "Grade XI Chemistry achiever - 48/50", AltText = "Grade XI Chemistry achiever Dhruv Khatri 48 out of 50" },
         new GalleryPhotoViewModel { ImagePath = "~/images/gallery/maths-achiever-jinay.jpg", Title = "Maths Achiever", Caption = "Jinay - 79/80 in Class 9 Maths", AltText = "Jinay Class 9 CBSE Maths achiever 79 out of 80" },
-        new GalleryPhotoViewModel { ImagePath = "~/images/gallery/science-100-samvid-shah.jpg", Title = "100/100 in Science", Caption = "Samvid Shah - 100/100 in Std 10 Science", AltText = "Samvid Shah Student of the Year Science 100 out of 100" },
         new GalleryPhotoViewModel { ImagePath = "~/images/gallery/student-of-the-year-nishra-shah.jpg", Title = "Student of the Year", Caption = "Student of the Year - Nishra Shah (Science 98/100)", AltText = "Student of the Year Nishra Shah Science 98 out of 100" },
         new GalleryPhotoViewModel { ImagePath = "~/images/gallery/chemistry-topper-dhyan-vazir.jpg", Title = "Chemistry Topper", Caption = "Dhyan Vazir - Chemistry 48/50, Class XI", AltText = "Dhyan Vazir Class XI Chemistry topper 48 out of 50" },
         new GalleryPhotoViewModel { ImagePath = "~/images/gallery/science-maths-topper-heny-thakarar.jpg", Title = "Maths & Science Topper", Caption = "Heny Thakarar - Maths & Science 39/40", AltText = "Heny Thakarar Class 10 CBSE Maths and Science 39 out of 40" },
@@ -137,9 +143,7 @@ public class HomeController : Controller
         new GalleryPhotoViewModel { ImagePath = "~/images/gallery/classroom-students-writing.jpg", Title = "Inside the Classroom", Caption = "Students focused during class", AltText = "Parasmani students writing and studying at desks in a classroom" },
         new GalleryPhotoViewModel { ImagePath = "~/images/gallery/classroom-energy.jpg", Title = "Classroom Energy", Caption = "A lively Parasmani classroom", AltText = "Parasmani students enjoying in the classroom with Dr Neel Sir" },
         new GalleryPhotoViewModel { ImagePath = "~/images/gallery/maths-science-speciality.jpg", Title = "Our Speciality", Caption = "Focused Maths & Science teaching by Dr. Neel Sir", AltText = "Parasmani Classes poster about Maths and Science speciality" },
-        new GalleryPhotoViewModel { ImagePath = "~/images/gallery/neel-sir-students-whiteboard.jpg", Title = "Personal Attention", Caption = "Personal attention from Dr. Neel Sir", AltText = "Dr. Neel Sir with students in front of the whiteboard" },
         new GalleryPhotoViewModel { ImagePath = "~/images/gallery/parasmani-parivaar-christmas.jpg", Title = "Parasmani Parivaar", Caption = "Parasmani Parivaar celebrations", AltText = "Parasmani Parivaar Christmas celebration with teachers and students" },
-        new GalleryPhotoViewModel { ImagePath = "~/images/gallery/neel-sir-digital-board-teaching.jpg", Title = "Teaching on the Digital Board", Caption = "Dr. Neel Sir explaining trigonometry on the digital board", AltText = "Dr. Neel Sir explaining trigonometry formulae on the digital board" },
         new GalleryPhotoViewModel { ImagePath = "~/images/gallery/classroom-students-studying.jpg", Title = "Students in Class", Caption = "Students learning in the Parasmani classroom", AltText = "Parasmani students writing at desks in the classroom" },
     };
 
