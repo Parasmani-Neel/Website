@@ -13,6 +13,7 @@
                     students master Maths &amp; Science (Std 8-10) and Chemistry &amp; Biology (Std 11-12) for board exams and competitive exams like JEE, NEET and GUJCET.</p>
                 <div class="d-flex flex-wrap gap-3 mt-4">
                     <a asp-controller="Home" asp-action="Contact" class="btn btn-cta btn-lg">Book a Free Demo Class</a>
+                    <a asp-controller="Home" asp-action="Results" class="btn btn-lg" style="background:var(--gold); color:var(--navy-dark); font-weight:700;"><i class="bi bi-trophy-fill me-1"></i>See Our Results</a>
                     <a asp-controller="Home" asp-action="Courses" class="btn btn-lg" style="border:2px solid rgba(255,255,255,.4); color:#fff;">Explore Courses</a>
                 </div>
                 <div class="hero-stats mt-5 p-4">
@@ -51,26 +52,11 @@
     </div>
 </section>
 
-<section class="stat-strip py-5">
-    <div class="container">
-        <div class="row text-center g-4">
-            @foreach (var stat in HomeController.Stats)
-            {
-                <div class="col-6 col-lg-3">
-                    <div class="stat-icon"><i class="bi @stat.Icon"></i></div>
-                    <div class="stat-value">@stat.Value</div>
-                    <div class="stat-label">@stat.Label</div>
-                </div>
-            }
-        </div>
-    </div>
-</section>
-
 <section class="section toppers-section" id="toppers">
     <div class="container">
         <div class="text-center mx-auto mb-4" style="max-width:680px;">
             <span class="eyebrow"><i class="bi bi-trophy-fill me-1"></i> Our Toppers</span>
-            <h2 class="section-title mt-2">100/100 Scorers</h2>
+            <h2 class="section-title mt-2">Our Real Results — 100/100 Scorers &amp; Star Achievers</h2>
             <p class="section-lead mx-auto">Proud moments of Parasmani — our perfect-score achievers.</p>
         </div>
         <div class="row g-4 justify-content-center mb-5">
@@ -92,8 +78,8 @@
         <div class="row g-3 justify-content-center">
             @foreach (var r in HomeController.ResultList.Where(r => r.Percentage != "100/100"))
             {
-                <div class="col-sm-6 col-lg-4">
-                    <div class="result-card">
+                <div class="col-6 col-md-4 col-lg">
+                    <div class="result-card result-card-compact text-center">
                         <h6 class="mb-1">@r.Name</h6>
                         <p class="small text-muted mb-1">@r.Achievement</p>
                         @if (!string.IsNullOrEmpty(r.Percentage))
@@ -106,6 +92,21 @@
         </div>
         <div class="text-center mt-4">
             <a asp-controller="Home" asp-action="Results" class="btn btn-navy">See All Results</a>
+        </div>
+    </div>
+</section>
+
+<section class="stat-strip py-5">
+    <div class="container">
+        <div class="row text-center g-4">
+            @foreach (var stat in HomeController.Stats)
+            {
+                <div class="col-6 col-lg-3">
+                    <div class="stat-icon"><i class="bi @stat.Icon"></i></div>
+                    <div class="stat-value">@stat.Value</div>
+                    <div class="stat-label">@stat.Label</div>
+                </div>
+            }
         </div>
     </div>
 </section>

@@ -39,12 +39,12 @@
         <div class="row g-4">
             @foreach (var r in Model.Where(r => r.Percentage != "100/100"))
             {
-                <div class="col-md-6 col-lg-3">
-                    <div class="result-card">
+                <div class="col-6 col-md-4 col-lg">
+                    <div class="result-card result-card-compact text-center">
                         <i class="bi bi-trophy-fill fs-3 mb-2" style="color:var(--gold);"></i>
                         <h6 class="mb-1">@r.Name</h6>
                         <p class="small text-muted mb-1">@r.Achievement</p>
-                        <div class="d-flex justify-content-between align-items-center mt-2">
+                        <div class="d-flex justify-content-center gap-2 align-items-center mt-2">
                             <span class="small text-muted">@r.Year</span>
                             @if (!string.IsNullOrEmpty(r.Percentage))
                             {
