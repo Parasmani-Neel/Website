@@ -502,6 +502,11 @@ a { text-decoration: none; }
 .topper-100-score{font-family:var(--font-heading);font-weight:800;font-size:3rem;line-height:1;color:var(--gold-light);margin-bottom:.7rem;text-shadow:0 4px 18px rgba(0,0,0,.35)}
 .topper-100-subject{color:#dbe6f4;font-weight:600}
 .topper-100-year{color:var(--gold-light);font-weight:700;font-size:.95rem;letter-spacing:.04em}
+.topper-100-flex{display:flex;align-items:center;gap:1rem;text-align:left}
+.topper-100-photo{width:84px;height:84px;flex:0 0 84px;border-radius:50%;object-fit:cover;object-position:top center;border:3px solid var(--gold-light);box-shadow:0 10px 24px rgba(0,0,0,.35);background:var(--navy-dark)}
+.topper-100-initials{display:flex;align-items:center;justify-content:center;font-family:var(--font-heading);font-weight:800;font-size:1.6rem;color:var(--gold-light)}
+.topper-100-details{min-width:0}
+@media (max-width:575.98px){.topper-100-flex{flex-direction:column;text-align:center}.topper-100-photo{width:96px;height:96px;flex-basis:96px}}
 
 /* ===== All real results visible / compact ===== */
 .result-card-compact{padding:1rem .7rem;border-left:none;border-top:4px solid var(--gold)}

@@ -75,10 +75,10 @@ public class HomeController : Controller
     // Real achievers taken from the result posters in the gallery below.
     public static readonly List<ResultHighlightViewModel> ResultList = new()
     {
-        new ResultHighlightViewModel { Name = "Samvid Shah", Achievement = "Std 10 Science", Year = "2026", Percentage = "100/100" },
-        new ResultHighlightViewModel { Name = "Shah Punya", Achievement = "Std 10 Maths", Year = "2025", Percentage = "100/100" },
-        new ResultHighlightViewModel { Name = "Bindi Shah", Achievement = "Std 10 Science", Year = "2024", Percentage = "100/100" },
-        new ResultHighlightViewModel { Name = "Monal Shah", Achievement = "Chemistry", Year = "", Percentage = "100/100" },
+        new ResultHighlightViewModel { Name = "Samvid Shah", Achievement = "Std 10 Science", Year = "2026", Percentage = "100/100", ImagePath = "~/images/gallery/science-100-samvid-shah.jpg", Initials = "SS" },
+        new ResultHighlightViewModel { Name = "Shah Punya", Achievement = "Std 10 Maths", Year = "2025", Percentage = "100/100", ImagePath = "~/images/gallery/maths-topper-shah-punya.jpg", Initials = "SP" },
+        new ResultHighlightViewModel { Name = "Bindi Shah", Achievement = "Std 10 Science", Year = "2024", Percentage = "100/100", ImagePath = "~/images/gallery/science-topper-bindi-shah.jpg", Initials = "BS" },
+        new ResultHighlightViewModel { Name = "Monal Shah", Achievement = "Chemistry", Year = "", Percentage = "100/100", Initials = "MS" },
         new ResultHighlightViewModel { Name = "Nishra Shah", Achievement = "Student of the Year - Science", Year = "", Percentage = "98/100" },
         new ResultHighlightViewModel { Name = "Yashvi Shah", Achievement = "Student of the Year - Science 99, Std Maths 95", Year = "", Percentage = "" },
         new ResultHighlightViewModel { Name = "Heny Thakarar", Achievement = "Class 10 CBSE Maths & Science", Year = "", Percentage = "39/40" },

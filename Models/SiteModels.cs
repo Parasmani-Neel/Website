@@ -26,6 +26,8 @@ public class ResultHighlightViewModel
     public string Achievement { get; set; } = "";
     public string Year { get; set; } = "";
     public string Percentage { get; set; } = "";
+    public string ImagePath { get; set; } = "";
+    public string Initials { get; set; } = "";
 }
 
 public class StatViewModel
