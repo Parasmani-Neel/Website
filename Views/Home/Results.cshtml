@@ -55,32 +55,37 @@
     </div>
 </section>
 
-<section class="section section-alt">
+<section class="section section-alt" id="google-reviews">
     <div class="container">
-        <div class="text-center mx-auto mb-5" style="max-width:640px;">
-            <span class="eyebrow">Testimonials</span>
-            <h2 class="section-title mt-2">Hear From Our Students</h2>
+        <div class="text-center mx-auto mb-5" style="max-width:680px;">
+            <span class="eyebrow"><i class="bi bi-google me-1"></i> Google Reviews</span>
+            <h2 class="section-title mt-2">Rated @HomeController.GoogleRating.ToString("0.0") on Google</h2>
+            <p class="section-lead mx-auto mt-3">Real reviews from students and parents on Google.</p>
+            <a href="@HomeController.GoogleReviewsUrl" target="_blank" rel="noopener" class="btn btn-navy mt-3">
+                <i class="bi bi-google me-2"></i>Read reviews on Google
+            </a>
         </div>
         <div class="row g-4">
-            @foreach (var t in HomeController.Testimonials)
+            @foreach (var review in HomeController.GoogleReviews)
             {
-                <div class="col-md-4">
-                    <div class="testimonial-card">
-                        <div class="mb-2">
-                            @for (int i = 0; i < t.Rating; i++)
+                <div class="col-md-6 col-lg-4">
+                    <article class="google-review-card">
+                        <div class="d-flex align-items-center gap-3 mb-3">
+                            <div class="testimonial-avatar">@review.ReviewerName.Substring(0, 1).ToUpper()</div>
+                            <div>
+                                <h6 class="mb-0">@review.ReviewerName</h6>
+                                <p class="small text-muted mb-0">@review.RelativeDate &middot; via Google</p>
+                            </div>
+                            <i class="bi bi-google ms-auto google-review-icon" aria-hidden="true"></i>
+                        </div>
+                        <div class="google-stars mb-2" aria-label="@review.Rating out of 5 stars">
+                            @for (int i = 0; i < review.Rating; i++)
                             {
                                 <i class="bi bi-star-fill"></i>
                             }
                         </div>
-                        <p class="text-muted">"@t.Quote"</p>
-                        <div class="d-flex align-items-center gap-3 mt-3">
-                            <div class="testimonial-avatar">@t.Name.Substring(0,1)</div>
-                            <div>
-                                <h6 class="mb-0">@t.Name</h6>
-                                <p class="small text-muted mb-0">@t.Batch</p>
-                            </div>
-                        </div>
-                    </div>
+                        <p class="text-muted mb-0">@review.Text</p>
+                    </article>
                 </div>
             }
         </div>

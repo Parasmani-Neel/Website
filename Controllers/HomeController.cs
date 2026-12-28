@@ -71,26 +71,25 @@ public class HomeController : Controller
         new FacultyViewModel { Name = "Riddhi Mam", Subject = "Biology & Science", Qualification = "M.Sc Biology, B.Ed", Experience = "Std 8-12 Biology & Science faculty", Initials = "RM" },
     };
 
-    public static readonly List<TestimonialViewModel> Testimonials = new()
-    {
-        new TestimonialViewModel { Name = "Priya Mehta", Batch = "Std 12 - Batch 2025", Quote = "Dr. Neel Sir's Chemistry classes made even the toughest organic reactions easy to remember. Scored 96% in boards!", Rating = 5 },
-        new TestimonialViewModel { Name = "Arjun Patel", Batch = "Std 12 - Batch 2025", Quote = "Riddhi Mam's Biology diagrams and revision notes here are unmatched. Cleared NEET with a great rank.", Rating = 5 },
-        new TestimonialViewModel { Name = "Sneha Desai", Batch = "Std 9 - Batch 2026", Quote = "Small batches, personal attention and weekly tests keep me on track every single week.", Rating = 5 },
-    };
 
+    // Real achievers taken from the result posters in the gallery below.
     public static readonly List<ResultHighlightViewModel> ResultList = new()
     {
-        new ResultHighlightViewModel { Name = "Priya Mehta", Achievement = "Std 12 Science Topper", Year = "2025", Percentage = "96.4%" },
-        new ResultHighlightViewModel { Name = "Arjun Patel", Achievement = "NEET Qualified - AIR 842", Year = "2025", Percentage = "" },
-        new ResultHighlightViewModel { Name = "Dhruvi Shah", Achievement = "Std 10 School Topper", Year = "2025", Percentage = "98.2%" },
-        new ResultHighlightViewModel { Name = "Kunal Rana", Achievement = "Std 12 Biology - 99/100", Year = "2024", Percentage = "" },
+        new ResultHighlightViewModel { Name = "Bindi Shah", Achievement = "Std 10 Science", Year = "", Percentage = "100/100" },
+        new ResultHighlightViewModel { Name = "Shah Punya", Achievement = "Std 10 Maths", Year = "", Percentage = "100/100" },
+        new ResultHighlightViewModel { Name = "Samvid Shah", Achievement = "Std 10 Science", Year = "", Percentage = "100/100" },
+        new ResultHighlightViewModel { Name = "Nishra Shah", Achievement = "Student of the Year - Science", Year = "", Percentage = "98/100" },
+        new ResultHighlightViewModel { Name = "Yashvi Shah", Achievement = "Student of the Year - Science 99, Std Maths 95", Year = "", Percentage = "" },
+        new ResultHighlightViewModel { Name = "Heny Thakarar", Achievement = "Class 10 CBSE Maths & Science", Year = "", Percentage = "39/40" },
+        new ResultHighlightViewModel { Name = "Dhyan Vazir", Achievement = "Class XI Chemistry", Year = "", Percentage = "48/50" },
+        new ResultHighlightViewModel { Name = "Jinay", Achievement = "Class 9 CBSE Maths", Year = "", Percentage = "79/80" },
     };
 
     public static readonly List<StatViewModel> Stats = new()
     {
         new StatViewModel { Value = "15+", Label = "Years of Excellence", Icon = "bi-calendar3" },
-        new StatViewModel { Value = "2000+", Label = "Students Mentored", Icon = "bi-people" },
-        new StatViewModel { Value = "98%", Label = "Board Pass Rate", Icon = "bi-graph-up-arrow" },
+        new StatViewModel { Value = "4.9", Label = "Google Rating", Icon = "bi-star-fill" },
+        new StatViewModel { Value = "Small", Label = "Batch Size", Icon = "bi-people" },
         new StatViewModel { Value = "Class 8-12", Label = "Grades Covered", Icon = "bi-mortarboard-fill" },
     };
 
@@ -101,17 +100,22 @@ public class HomeController : Controller
     // Verified from the institute's Google listing (link supplied by the institute).
     public const string GoogleReviewsUrl = "https://share.google/nVoyRhrPSC99Gdsww";
     public const double GoogleRating = 4.9;
-    public const int GoogleReviewCount = 179;
+    public const int GoogleReviewCount = 180;
     public const string WhatsAppEnquiryUrl = "https://wa.me/918000456649?text=Hello%20Parasmani%20Classes%2C%20I%20want%20to%20enquire%20about%20admission%2Fcourses.";
 
+    // Real reviews copied from the institute's Google listing (checked 22 Dec 2026: 4.9 stars, 180 reviews).
     public static readonly List<GoogleReviewViewModel> GoogleReviews = new()
     {
-        new GoogleReviewViewModel { ReviewerName = "Jiya Thakkar", Rating = 5, RelativeDate = "6 days ago", Text = "Parasmani Classes is one of the best coaching institutes I’ve experienced. The teachers are highly experienced, supportive, and explain every concept in a very clear and easy-to-understand manner. They pay personal attention to each student and are always ready to clear doubts, no matter how many times you ask. The study material is well-organized, regular tests help in improving performance, and the overall learning environment is very positive and motivating. I’ve seen a noticeable improvement in my understanding and confidence after joining Parasmani Classes. Highly recommended for students who want strong concepts and good results!" },
-        new GoogleReviewViewModel { ReviewerName = "Ankita Shah", Rating = 5, RelativeDate = "3 months ago", Text = "My son krishiv is going to parasmani classes and I am very much satisfied. All faculties are taking personal interest in teaching. The way of teaching, regular tests, assignments, worksheets etc everything is well managed. The students are individually paid attention. I think it's a best class of Paldi area." },
-        new GoogleReviewViewModel { ReviewerName = "rashid ansari", Rating = 5, RelativeDate = "a year ago", Text = "My experience with Parasmani classes has been very positive. The teachers are knowledgeable, supportive, and genuinely care about the student's progress. They explain concepts clearly and make learning enjoyable. Regular tests and personalized attention help track and improve performance. The study material is well-organized and covers the syllabus thoroughly. The atmosphere is motivating and encourages students to do their best. Overall, I highly recommend Parasmani classes for anyone looking for quality education and personal attention." },
-        new GoogleReviewViewModel { ReviewerName = "Hitesh Soni", Rating = 5, RelativeDate = "a year ago", Text = "Dear Parasmani Classes Team, I wanted to take a moment to express my heartfelt gratitude for the excellent education and support you have provided to my child. Your dedication and commitment to fostering a positive learning environment have made a significant impact on his academic journey. The personalized attention and innovative teaching methods at Parasmani Classes have greatly enhanced his understanding and enthusiasm for learning. I appreciate the regular updates and open communication, which keep me informed about his progress and areas for improvement. Thank you for your hard work and for being such an integral part of my child's educational development. I highly recommend Parasmani Classes to any parent seeking quality education for their children." },
-        new GoogleReviewViewModel { ReviewerName = "Shaurya Parmar", Rating = 5, RelativeDate = "a year ago", Text = "Best institute for science students. All teachers are very polite and nice. They are explaining each and every topic in detail in a easy manner. They take regular tests and make us practice a lot in every chapter. Best class in area for JEE NEET and BOARDS" },
-        new GoogleReviewViewModel { ReviewerName = "Aayush Shah", Rating = 5, RelativeDate = "2 years ago", Text = "I have been studying at Parasmani since class 8th and I have never come across such good teachers like Paras Sir and Mani Ma'am and their teaching style is amazing. If you are studying science stream then Parasmani is the best." },
+        new GoogleReviewViewModel { ReviewerName = "Ankita Shah", Rating = 5, RelativeDate = "3 months ago", Text = "Their studies and extra practice is highly verified. This classes just feels like home… Even I got 80/80 in science 10th board exam." },
+        new GoogleReviewViewModel { ReviewerName = "Rashid Ansari", Rating = 5, RelativeDate = "a year ago", Text = "Neel Sir's passion for teaching and dedication to his students truly shines… Much impressed with your smart board and innovative method of teaching." },
+        new GoogleReviewViewModel { ReviewerName = "Hitesh Soni", Rating = 5, RelativeDate = "a year ago", Text = "We are really grateful to have you and Riddhi Ma'am as our teachers and mentors… thankful to you and the whole Parasmani family!!" },
+        new GoogleReviewViewModel { ReviewerName = "Tathya Panchal", Rating = 5, RelativeDate = "a year ago", Text = "Parasmani Tuition Classes is a fantastic learning hub! Neel Sir's math and chemistry skills are excellent, and Riddhi Ma'am's science, biology, and physics expertise is truly commendable." },
+        new GoogleReviewViewModel { ReviewerName = "Krishiv Trivedi", Rating = 5, RelativeDate = "a year ago", Text = "Neel sir is the best teacher… I am very grateful to be a part of Parasmani family. It is the best tuition classes." },
+        new GoogleReviewViewModel { ReviewerName = "Deep Khatri", Rating = 5, RelativeDate = "a year ago", Text = "Sir and Ma'am teach with dedication, ensuring every student understands the concepts well. Their guidance and personal attention have truly made a difference." },
+        new GoogleReviewViewModel { ReviewerName = "Savita Chandel", Rating = 5, RelativeDate = "2 years ago", Text = "He gives us best examples and knowledge with textual explanation and also with fun… Riddhi mam for biology, she teach biology very superb." },
+        new GoogleReviewViewModel { ReviewerName = "Nimisha Modi", Rating = 5, RelativeDate = "2 years ago", Text = "The teaching of Neel sir and Riddhi ma'am is extraordinary… They conduct regular tests for students, which is very helpful to score well." },
+        new GoogleReviewViewModel { ReviewerName = "Vandana", Rating = 5, RelativeDate = "5 years ago", Text = "Maths science were not so easy before my son join with Neel sir… Chapterwise exams, difficulties sessions, dayouts make our child more confident and disciplined." },
+        new GoogleReviewViewModel { ReviewerName = "Yogini Khatri", Rating = 5, RelativeDate = "5 years ago", Text = "Best tuition classes in Paldi. Neel sir and Riddhi ma'am are very supportive… Regular tests and personal attention is given to every child." },
     };
 
     public static readonly List<GalleryPhotoViewModel> GalleryPhotos = new()

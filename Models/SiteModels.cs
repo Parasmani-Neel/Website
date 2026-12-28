@@ -20,14 +20,6 @@ public class FacultyViewModel
     public string Initials { get; set; } = "";
 }
 
-public class TestimonialViewModel
-{
-    public string Name { get; set; } = "";
-    public string Batch { get; set; } = "";
-    public string Quote { get; set; } = "";
-    public int Rating { get; set; } = 5;
-}
-
 public class ResultHighlightViewModel
 {
     public string Name { get; set; } = "";
