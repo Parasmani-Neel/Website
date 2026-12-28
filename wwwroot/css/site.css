@@ -501,6 +501,7 @@ a { text-decoration: none; }
 .topper-100-badge{position:absolute;top:14px;right:14px;background:linear-gradient(135deg,var(--gold),var(--gold-light));color:var(--navy-dark);font-weight:800;font-size:.8rem;padding:.35rem .8rem;border-radius:999px;box-shadow:0 8px 18px rgba(0,0,0,.3)}
 .topper-100-score{font-family:var(--font-heading);font-weight:800;font-size:3rem;line-height:1;color:var(--gold-light);margin-bottom:.7rem;text-shadow:0 4px 18px rgba(0,0,0,.35)}
 .topper-100-subject{color:#dbe6f4;font-weight:600}
+.topper-100-year{color:var(--gold-light);font-weight:700;font-size:.95rem;letter-spacing:.04em}
 
 /* ===== All real results visible / compact ===== */
 .result-card-compact{padding:1rem .7rem;border-left:none;border-top:4px solid var(--gold)}

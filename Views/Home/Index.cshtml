@@ -66,12 +66,16 @@
         <div class="row g-4 justify-content-center mb-5">
             @foreach (var r in HomeController.ResultList.Where(r => r.Percentage == "100/100"))
             {
-                <div class="col-md-6 col-lg-4">
+                <div class="col-md-6 col-lg-3">
                     <div class="topper-100-card">
                         <span class="topper-100-badge"><i class="bi bi-trophy-fill me-1"></i>100/100</span>
                         <div class="topper-100-score">@r.Percentage</div>
                         <h4 class="mb-1">@r.Name</h4>
                         <p class="mb-0 topper-100-subject">@r.Achievement</p>
+                        @if (!string.IsNullOrEmpty(r.Year))
+                        {
+                            <p class="mb-0 mt-1 topper-100-year">Year @r.Year</p>
+                        }
                     </div>
                 </div>
             }
