@@ -4,15 +4,39 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>@ViewData["Title"] - Parasmani Classes</title>
-    <meta name="description" content="Parasmani Classes, Paldi, Ahmedabad - Coaching for Class 8 to 12: Maths & Science (8-10) and Chemistry & Biology (11-12). Board exam and JEE, NEET and GUJCET competitive exam foundation batches." />
+    <meta name="description" content="@(ViewData["Description"] ?? "Parasmani Classes, Paldi, Ahmedabad - Coaching for Class 8 to 12: Maths & Science (8-10) and Chemistry & Biology (11-12).")" />
     <link rel="canonical" href="https://parasmanituition.com@(Context.Request.Path)" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Parasmani Classes" />
     <meta property="og:title" content="@ViewData["Title"] - Parasmani Classes" />
-    <meta property="og:description" content="Parasmani Classes, Paldi, Ahmedabad - Coaching for Class 8 to 12, JEE, NEET and GUJCET foundation batches by Dr. Neel Sir. Rated 4.9 on Google." />
+    <meta property="og:description" content="@(ViewData["Description"] ?? "Parasmani Classes, Paldi, Ahmedabad - Coaching for Class 8 to 12, JEE, NEET and GUJCET foundation batches by Dr. Neel Sir. Rated 4.9 on Google.")" />
     <meta property="og:url" content="https://parasmanituition.com@(Context.Request.Path)" />
     <meta property="og:image" content="https://parasmanituition.com/images/gallery/students-group-photo.jpg" />
     <meta name="twitter:card" content="summary_large_image" />
+    <script type="application/ld+json">
+    {
+      "@@context": "https://schema.org",
+      "@@type": ["EducationalOrganization", "LocalBusiness"],
+      "name": "Parasmani Classes",
+      "url": "https://parasmanituition.com/",
+      "email": "Info@parasmanituition.com",
+      "telephone": "+91 80004 56649",
+      "address": {
+        "@@type": "PostalAddress",
+        "streetAddress": "307-308, Sahjanand Plaza, above Fashion House, Freniben Desai Marg, near Hiral Complex, Ashoknagar Society, Bhattha, Paldi",
+        "addressLocality": "Ahmedabad",
+        "addressRegion": "Gujarat",
+        "postalCode": "380007",
+        "addressCountry": "IN"
+      },
+      "sameAs": ["https://www.instagram.com/parasmanituitions/"],
+      "aggregateRating": { "@@type": "AggregateRating", "ratingValue": "4.9", "reviewCount": "180" },
+      "openingHoursSpecification": [
+        { "@@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"], "opens": "07:00", "closes": "22:00" },
+        { "@@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "09:00", "closes": "13:00" }
+      ]
+    }
+    </script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -24,15 +48,13 @@
     <div class="top-bar d-none d-md-block">
         <div class="container d-flex justify-content-between align-items-center py-1">
             <div class="small">
-                <i class="bi bi-geo-alt-fill me-1"></i> Shree Sahjananand Plaza, Freniben Desai Marg, Ashoknagar Society, Bhatta, Paldi, Ahmedabad, Gujarat 380007
+                <i class="bi bi-geo-alt-fill me-1"></i> 307-308, Sahjanand Plaza, above Fashion House, Freniben Desai Marg, near Hiral Complex, Ashoknagar Society, Bhattha, Paldi, Ahmedabad, Gujarat 380007
                 <span class="mx-3">|</span>
                 <i class="bi bi-clock-fill me-1"></i> Mon - Sat: 7:00 AM - 10:00 PM, Sun: 9:00 AM - 1:00 PM
             </div>
             @* <div class="small d-flex align-items-center gap-3">
                 <a href="tel:+918000456649" class="text-white text-decoration-none"><i class="bi bi-telephone-fill me-1"></i> +91 80004 56649</a>
-                <a href="#" class="text-white"><i class="bi bi-facebook"></i></a>
-                <a href="#" class="text-white"><i class="bi bi-instagram"></i></a>
-                <a href="#" class="text-white"><i class="bi bi-youtube"></i></a>
+                <a href="https://www.instagram.com/parasmanituitions/" target="_blank" rel="noopener" class="text-white" aria-label="Parasmani Classes on Instagram"><i class="bi bi-instagram"></i></a>
             </div> *@
         </div>
     </div>
@@ -82,9 +104,7 @@
                         Dr. Neel Sir and Riddhi Mam.
                     </p>
                     <div class="d-flex gap-2 mt-3">
-                        <a href="#" class="social-btn"><i class="bi bi-facebook"></i></a>
-                        <a href="#" class="social-btn"><i class="bi bi-instagram"></i></a>
-                        <a href="#" class="social-btn"><i class="bi bi-youtube"></i></a>
+                        <a href="https://www.instagram.com/parasmanituitions/" target="_blank" rel="noopener" class="social-btn" aria-label="Parasmani Classes on Instagram"><i class="bi bi-instagram"></i></a>
                         <a href="https://wa.me/918000456649?text=Hello%20Parasmani%20Classes%2C%20I%20want%20to%20enquire%20about%20admission%2Fcourses." target="_blank" rel="noopener" class="social-btn" aria-label="Enquire on WhatsApp"><i class="bi bi-whatsapp"></i></a>
                     </div>
                 </div>
@@ -111,9 +131,9 @@
                 <div class="col-lg-3">
                     <h6 class="footer-heading">Contact</h6>
                     <ul class="list-unstyled footer-links">
-                        <li><i class="bi bi-geo-alt-fill me-2"></i>Shree Sahjananand Plaza, Freniben Desai Marg, near Hiral Complex, Ashoknagar Society, Bhatta, Paldi, Ahmedabad, Gujarat 380007</li>
+                        <li><i class="bi bi-geo-alt-fill me-2"></i>307-308, Sahjanand Plaza, above Fashion House, Freniben Desai Marg, near Hiral Complex, Ashoknagar Society, Bhattha, Paldi, Ahmedabad, Gujarat 380007</li>
                         <li><i class="bi bi-telephone-fill me-2"></i>+91 80004 56649</li>
-                        <li><i class="bi bi-envelope-fill me-2"></i>info@parasmaniclasses.com</li>
+                        <li><i class="bi bi-envelope-fill me-2"></i>Info@parasmanituition.com</li>
                         <li><i class="bi bi-clock-fill me-2"></i>Mon - Sat: 7:00 AM - 10:00 PM, Sun: 9:00 AM - 1:00 PM</li>
                     </ul>
                 </div>
