@@ -562,6 +562,4 @@ a { text-decoration: none; }
 .rank-2 .weekly-rank{background:#8fa3b8}
 .rank-3 .weekly-rank{background:#c07a3a}
 .weekly-name{font-family:var(--font-heading);font-weight:700;color:var(--navy);flex:1;min-width:0}
-.weekly-marks{font-family:var(--font-heading);font-weight:800;font-size:1.25rem;color:var(--teal)}
-.weekly-total{font-size:.85rem;color:var(--text-muted);font-weight:600}
 @media(prefers-reduced-motion:reduce){.weekly-topper-icon{animation:none}}
