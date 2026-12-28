@@ -563,3 +563,17 @@ a { text-decoration: none; }
 .rank-3 .weekly-rank{background:#c07a3a}
 .weekly-name{font-family:var(--font-heading);font-weight:700;color:var(--navy);flex:1;min-width:0}
 @media(prefers-reduced-motion:reduce){.weekly-topper-icon{animation:none}}
+/* Hero auto-rotating 3D Chemistry + Biology orbs (visible without hover) */
+.hero-3d-orbit{display:flex;justify-content:center;gap:2.2rem;margin:0 auto 1.4rem;perspective:900px}
+.orbit-orb{position:relative;width:132px;height:132px;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;transform-style:preserve-3d;animation:orbSpin 7s ease-in-out infinite}
+.orb-chem{background:radial-gradient(circle at 32% 28%,rgba(153,246,228,.95),rgba(13,148,136,.85) 45%,rgba(11,37,69,.9));box-shadow:0 26px 50px rgba(13,148,136,.45),inset -14px -18px 34px rgba(0,0,0,.35),inset 10px 12px 24px rgba(255,255,255,.35)}
+.orb-bio{background:radial-gradient(circle at 32% 28%,rgba(187,247,208,.95),rgba(34,197,94,.85) 45%,rgba(11,37,69,.9));box-shadow:0 26px 50px rgba(34,197,94,.4),inset -14px -18px 34px rgba(0,0,0,.35),inset 10px 12px 24px rgba(255,255,255,.35);animation-delay:-3.5s}
+.orbit-ring{position:absolute;inset:-13px;border:3px dashed rgba(244,201,93,.85);border-radius:50%;transform:rotateX(68deg);animation:ringSpin 6s linear infinite}
+.orbit-icon{font-size:2.7rem;color:#fff;line-height:1;filter:drop-shadow(0 8px 12px rgba(0,0,0,.35));animation:iconSpinY 5s ease-in-out infinite;transform-style:preserve-3d}
+.orbit-icon svg{width:46px;height:46px}
+.orbit-label{color:#fff;font-weight:800;font-size:.92rem;margin-top:.3rem;text-shadow:0 2px 8px rgba(0,0,0,.45)}
+@keyframes orbSpin{0%,100%{transform:rotateY(-24deg) rotateX(7deg) translateY(0)}50%{transform:rotateY(24deg) rotateX(-7deg) translateY(-13px)}}
+@keyframes ringSpin{from{transform:rotateX(68deg) rotateZ(0)}to{transform:rotateX(68deg) rotateZ(360deg)}}
+@keyframes iconSpinY{0%,100%{transform:rotateY(-32deg)}50%{transform:rotateY(32deg)}}
+@media(max-width:768px){.hero-3d-orbit{gap:1.3rem}.orbit-orb{width:104px;height:104px}.orbit-icon{font-size:2.1rem}.orbit-icon svg{width:36px;height:36px}}
+@media(prefers-reduced-motion:reduce){.orbit-orb,.orbit-ring,.orbit-icon{animation:none}}
