@@ -87,6 +87,7 @@ public class HomeController : Controller
 
     public static readonly List<StatViewModel> Stats = new()
     {
+        new StatViewModel { Value = "5000+", Label = "Students Mentored", Icon = "bi-people-fill" },
         new StatViewModel { Value = "15+", Label = "Years of Excellence", Icon = "bi-calendar3" },
         new StatViewModel { Value = "4.9", Label = "Google Rating", Icon = "bi-star-fill" },
         new StatViewModel { Value = "Small", Label = "Batch Size", Icon = "bi-people" },
