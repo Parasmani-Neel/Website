@@ -66,6 +66,50 @@
     </div>
 </section>
 
+<section class="section toppers-section" id="toppers">
+    <div class="container">
+        <div class="text-center mx-auto mb-4" style="max-width:680px;">
+            <span class="eyebrow"><i class="bi bi-trophy-fill me-1"></i> Our Toppers</span>
+            <h2 class="section-title mt-2">100/100 Scorers</h2>
+            <p class="section-lead mx-auto">Proud moments of Parasmani — our perfect-score achievers.</p>
+        </div>
+        <div class="row g-4 justify-content-center mb-5">
+            @foreach (var r in HomeController.ResultList.Where(r => r.Percentage == "100/100"))
+            {
+                <div class="col-md-6 col-lg-4">
+                    <div class="topper-100-card">
+                        <span class="topper-100-badge"><i class="bi bi-trophy-fill me-1"></i>100/100</span>
+                        <div class="topper-100-score">@r.Percentage</div>
+                        <h4 class="mb-1">@r.Name</h4>
+                        <p class="mb-0 topper-100-subject">@r.Achievement</p>
+                    </div>
+                </div>
+            }
+        </div>
+        <div class="text-center mb-4">
+            <h3 class="section-title">More Star Achievers</h3>
+        </div>
+        <div class="row g-3 justify-content-center">
+            @foreach (var r in HomeController.ResultList.Where(r => r.Percentage != "100/100"))
+            {
+                <div class="col-sm-6 col-lg-4">
+                    <div class="result-card">
+                        <h6 class="mb-1">@r.Name</h6>
+                        <p class="small text-muted mb-1">@r.Achievement</p>
+                        @if (!string.IsNullOrEmpty(r.Percentage))
+                        {
+                            <span class="fw-bold" style="color:var(--teal);">@r.Percentage</span>
+                        }
+                    </div>
+                </div>
+            }
+        </div>
+        <div class="text-center mt-4">
+            <a asp-controller="Home" asp-action="Results" class="btn btn-navy">See All Results</a>
+        </div>
+    </div>
+</section>
+
 <section class="section">
     <div class="container">
         <div class="text-center mx-auto mb-5" style="max-width:640px;">
@@ -276,40 +320,6 @@
         <partial name="_Videos" />
         <div class="text-center mt-4">
             <a asp-controller="Home" asp-action="Gallery" class="btn btn-navy">View Full Gallery <i class="bi bi-arrow-right ms-1"></i></a>
-        </div>
-    </div>
-</section>
-
-<section class="section">
-    <div class="container">
-        <div class="row align-items-center g-5">
-            <div class="col-lg-5">
-                <span class="eyebrow">Results</span>
-                <h2 class="section-title mt-2 mb-3">Proud Moments of Parasmani</h2>
-                <p class="section-lead">Year after year, our students achieve outstanding results in board exams and competitive exams like JEE, NEET and GUJCET.
-                    Here are a few of our recent achievers.</p>
-                <a asp-controller="Home" asp-action="Results" class="btn btn-navy mt-2">See All Results</a>
-            </div>
-            <div class="col-lg-7">
-                <div class="row g-3">
-                    @foreach (var r in HomeController.ResultList)
-                    {
-                        <div class="col-sm-6">
-                            <div class="result-card">
-                                <h6 class="mb-1">@r.Name</h6>
-                                <p class="small text-muted mb-1">@r.Achievement</p>
-                                <div class="d-flex justify-content-between align-items-center">
-                                    <span class="small text-muted">@r.Year</span>
-                                    @if (!string.IsNullOrEmpty(r.Percentage))
-                                    {
-                                        <span class="fw-bold" style="color:var(--teal);">@r.Percentage</span>
-                                    }
-                                </div>
-                            </div>
-                        </div>
-                    }
-                </div>
-            </div>
         </div>
     </div>
 </section>

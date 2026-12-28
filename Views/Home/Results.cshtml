@@ -11,30 +11,33 @@
     </div>
 </section>
 
-<section class="stat-strip py-5">
+<section class="section toppers-section" id="toppers">
     <div class="container">
-        <div class="row text-center g-4">
-            @foreach (var stat in HomeController.Stats)
+        <div class="text-center mx-auto mb-4" style="max-width:680px;">
+            <span class="eyebrow"><i class="bi bi-trophy-fill me-1"></i> Our Toppers</span>
+            <h2 class="section-title mt-2">100/100 Scorers</h2>
+            <p class="section-lead mx-auto">Our perfect-score achievers — the pride of Parasmani.</p>
+        </div>
+        <div class="row g-4 justify-content-center mb-5">
+            @foreach (var r in Model.Where(r => r.Percentage == "100/100"))
             {
-                <div class="col-6 col-lg-3">
-                    <div class="stat-icon"><i class="bi @stat.Icon"></i></div>
-                    <div class="stat-value">@stat.Value</div>
-                    <div class="stat-label">@stat.Label</div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="topper-100-card">
+                        <span class="topper-100-badge"><i class="bi bi-trophy-fill me-1"></i>100/100</span>
+                        <div class="topper-100-score">@r.Percentage</div>
+                        <h4 class="mb-1">@r.Name</h4>
+                        <p class="mb-0 topper-100-subject">@r.Achievement</p>
+                    </div>
                 </div>
             }
         </div>
-    </div>
-</section>
-
-<section class="section">
-    <div class="container">
-        <div class="text-center mx-auto mb-5" style="max-width:680px;">
+        <div class="text-center mx-auto mb-4" style="max-width:680px;">
             <span class="eyebrow">Achievements</span>
             <h2 class="section-title mt-2">Our Star Performers</h2>
             <p class="section-lead mx-auto">We are proud of every student who has walked through our doors. Here are a few of our recent highlights.</p>
         </div>
         <div class="row g-4">
-            @foreach (var r in Model)
+            @foreach (var r in Model.Where(r => r.Percentage != "100/100"))
             {
                 <div class="col-md-6 col-lg-3">
                     <div class="result-card">
@@ -49,6 +52,21 @@
                             }
                         </div>
                     </div>
+                </div>
+            }
+        </div>
+    </div>
+</section>
+
+<section class="stat-strip py-5">
+    <div class="container">
+        <div class="row text-center g-4">
+            @foreach (var stat in HomeController.Stats)
+            {
+                <div class="col-6 col-lg-3">
+                    <div class="stat-icon"><i class="bi @stat.Icon"></i></div>
+                    <div class="stat-value">@stat.Value</div>
+                    <div class="stat-label">@stat.Label</div>
                 </div>
             }
         </div>
