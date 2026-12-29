@@ -101,12 +101,13 @@ public class HomeController : Controller
         },
         new WeeklyResultGroupViewModel
         {
-            ClassLabel = "Std 11 (EM)", Subject = "Chemistry", TotalMarks = "20",
+            ClassLabel = "Std 11 (EM)", Subject = "Chemistry", TotalMarks = "35",
             Toppers = new()
             {
-                new WeeklyTopperViewModel { Rank = 1, Name = "Jinay", Marks = "19.5" },
-                new WeeklyTopperViewModel { Rank = 2, Name = "Fuzail", Marks = "18.5" },
-                new WeeklyTopperViewModel { Rank = 3, Name = "Yog", Marks = "17.5" },
+                new WeeklyTopperViewModel { Rank = 1, Name = "Aisha", Marks = "31" },
+                new WeeklyTopperViewModel { Rank = 2, Name = "Dhvanit", Marks = "28" },
+                new WeeklyTopperViewModel { Rank = 3, Name = "Kavan", Marks = "25" },
+                new WeeklyTopperViewModel { Rank = 3, Name = "Jinay", Marks = "25" },
             }
         },
     };
