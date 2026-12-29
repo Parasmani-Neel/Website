@@ -122,7 +122,7 @@ public class HomeController : Controller
 
     public const string InstituteAddress = "307-308, Sahjanand Plaza, above Fashion House, Freniben Desai Marg, near Hiral Complex, Ashoknagar Society, Bhattha, Paldi, Ahmedabad, Gujarat 380007";
     public const string InstitutePhone = "+91 80004 56649";
-    public const string InstituteTimings = "Monday - Saturday: 7:00 AM - 10:00 PM, Sunday: 9:00 AM - 1:00 PM";
+    public const string InstituteTimings = "Monday - Saturday: 7:00 AM - 9:30 PM, Sunday: 9:00 AM - 5:00 PM";
 
     // Verified from the institute's Google listing (link supplied by the institute).
     public const string GoogleReviewsUrl = "https://share.google/nVoyRhrPSC99Gdsww";
