@@ -124,6 +124,41 @@
 
 <partial name="_WeeklyToppers" />
 
+<section class="section" id="student-confidence">
+    <div class="container">
+        <div class="text-center mx-auto mb-5" style="max-width:680px;">
+            <span class="eyebrow">Confidence Building</span>
+            <h2 class="section-title mt-2">Students Teach, Students Shine</h2>
+            <p class="section-lead mx-auto">At Parasmani, students regularly come to the smart board and explain sums to the class. It builds their confidence, develops public speaking, and makes concepts crystal clear.</p>
+        </div>
+        <div class="video-showcase mx-auto">
+            <video id="studentTeachingVideo" controls preload="none" class="w-100 h-100" data-video-src="~/videos/student-teaching.b64.txt">
+                Your browser does not support the video tag.
+            </video>
+        </div>
+        <script>
+            (function () {
+                var v = document.getElementById('studentTeachingVideo');
+                if (!v) return;
+                var loaded = false;
+                v.addEventListener('play', function () {
+                    if (loaded) return;
+                    loaded = true;
+                    v.pause();
+                    fetch(v.getAttribute('data-video-src')).then(function (r) { return r.text(); }).then(function (b64) {
+                        var bin = atob(b64.replace(/\s/g, ''));
+                        var bytes = new Uint8Array(bin.length);
+                        for (var i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+                        v.src = URL.createObjectURL(new Blob([bytes], { type: 'video/mp4' }));
+                        v.play();
+                    });
+                });
+            })();
+        </script>
+        <p class="text-center mt-3 mb-0"><strong>Our student explaining an HCF sum on the smart board</strong></p>
+    </div>
+</section>
+
 <section class="stat-strip py-5">
     <div class="container">
         <div class="row text-center g-4">
