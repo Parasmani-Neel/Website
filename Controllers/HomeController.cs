@@ -120,6 +120,26 @@ public class HomeController : Controller
                 new WeeklyTopperViewModel { Rank = 3, Name = "Haripriya", Marks = "15" },
             }
         },
+        new WeeklyResultGroupViewModel
+        {
+            ClassLabel = "Std 10 (EM)", Subject = "Maths", TotalMarks = "80",
+            Toppers = new()
+            {
+                new WeeklyTopperViewModel { Rank = 1, Name = "Hetansh", Marks = "74" },
+                new WeeklyTopperViewModel { Rank = 2, Name = "Priyanshi Shah", Marks = "73" },
+                new WeeklyTopperViewModel { Rank = 3, Name = "Bansari", Marks = "72" },
+            }
+        },
+        new WeeklyResultGroupViewModel
+        {
+            ClassLabel = "Std 10 (CBSE)", Subject = "Maths", TotalMarks = "80",
+            Toppers = new()
+            {
+                new WeeklyTopperViewModel { Rank = 1, Name = "Shaurya", Marks = "77" },
+                new WeeklyTopperViewModel { Rank = 2, Name = "Moxil", Marks = "76" },
+                new WeeklyTopperViewModel { Rank = 3, Name = "Yajat Sharma", Marks = "70" },
+            }
+        },
     };
 
     public static readonly List<StatViewModel> Stats = new()
