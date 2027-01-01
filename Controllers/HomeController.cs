@@ -91,12 +91,12 @@ public class HomeController : Controller
     {
         new WeeklyResultGroupViewModel
         {
-            ClassLabel = "Std 12 (EM)", Subject = "Chemistry", TotalMarks = "70",
+            ClassLabel = "Std 12 (EM)", Subject = "Chemistry", TotalMarks = "100",
             Toppers = new()
             {
-                new WeeklyTopperViewModel { Rank = 1, Name = "Parv", Marks = "43" },
-                new WeeklyTopperViewModel { Rank = 2, Name = "Tanmay", Marks = "36.5" },
-                new WeeklyTopperViewModel { Rank = 3, Name = "Jiya", Marks = "32" },
+                new WeeklyTopperViewModel { Rank = 1, Name = "Dhyan", Marks = "99" },
+                new WeeklyTopperViewModel { Rank = 2, Name = "Hitarth", Marks = "86" },
+                new WeeklyTopperViewModel { Rank = 3, Name = "Jiya", Marks = "80" },
             }
         },
         new WeeklyResultGroupViewModel
