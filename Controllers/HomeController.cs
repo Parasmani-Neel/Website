@@ -100,6 +100,26 @@ public class HomeController : Controller
         },
         new WeeklyResultGroupViewModel
         {
+            ClassLabel = "Std 10 (GSEB EM)", Subject = "Science", TotalMarks = "80",
+            Toppers = new()
+            {
+                new WeeklyTopperViewModel { Rank = 1, Name = "Shah Priyanshi S.", Marks = "" },
+                new WeeklyTopperViewModel { Rank = 2, Name = "Priyanshi Nagar", Marks = "" },
+                new WeeklyTopperViewModel { Rank = 3, Name = "Bansari", Marks = "" },
+            }
+        },
+        new WeeklyResultGroupViewModel
+        {
+            ClassLabel = "Std 10 (CBSE)", Subject = "Science", TotalMarks = "80",
+            Toppers = new()
+            {
+                new WeeklyTopperViewModel { Rank = 1, Name = "Moxil P. Shah", Marks = "" },
+                new WeeklyTopperViewModel { Rank = 2, Name = "Yajat Sharma", Marks = "" },
+                new WeeklyTopperViewModel { Rank = 3, Name = "Shaurya Mehta", Marks = "" },
+            }
+        },
+        new WeeklyResultGroupViewModel
+        {
             ClassLabel = "Std 12 (EM)", Subject = "Chemistry", TotalMarks = "100",
             Toppers = new()
             {
