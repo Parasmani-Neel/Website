@@ -91,6 +91,15 @@ public class HomeController : Controller
     {
         new WeeklyResultGroupViewModel
         {
+            ClassLabel = "Std 12 (GM)", Subject = "Chemistry", TotalMarks = "100",
+            Toppers = new()
+            {
+                new WeeklyTopperViewModel { Rank = 1, Name = "Apurva Darji", Marks = "" },
+                new WeeklyTopperViewModel { Rank = 2, Name = "Meet Prajapati", Marks = "" },
+            }
+        },
+        new WeeklyResultGroupViewModel
+        {
             ClassLabel = "Std 12 (EM)", Subject = "Chemistry", TotalMarks = "100",
             Toppers = new()
             {
